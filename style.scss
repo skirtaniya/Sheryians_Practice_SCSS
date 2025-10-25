@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: antiquewhite;
+    display: flex;
+    gap: 0.6%;
+    
+}
+
+section {
+    height: 100%;
+    flex-grow: 1;
+    background-size: cover;
+    background-position: center;
+    transition: all 0.5s ease;
+
+    &:nth-child(1) {
+        background-image: url(./ironman.jpg);
+    }
+
+    &:nth-child(2) {
+        background-image: url(./GhostRider.jpg);
+    }
+
+    &:nth-child(3) {
+        background-image: url(./thor.jpg);
+    }
+
+    &:nth-child(4) {
+        background-image: url(./hulk.jpg);
+    }
+
+    &:nth-child(5) {
+        background-image: url(./spiderman.jpg);
+    }
+
+    &:hover {
+        flex-grow: 2;
+    }
+}
